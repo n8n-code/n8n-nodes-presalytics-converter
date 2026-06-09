@@ -8,7 +8,7 @@ import type {
 export class PresalyticsConverterApi implements ICredentialType {
 	name = 'N8nDevPresalyticsConverterApi';
 
-	displayName = 'presalytics-converter API';
+	displayName = 'Presalytics Converter API';
 
 	icon: Icon = { light: 'file:../nodes/PresalyticsConverter/presalytics-converter.svg', dark: 'file:../nodes/PresalyticsConverter/presalytics-converter.dark.svg' };
 
@@ -22,7 +22,7 @@ export class PresalyticsConverterApi implements ICredentialType {
 			default: 'https://api.presalytics.io/doc-converter/',
 			required: true,
 			placeholder: 'https://api.presalytics.io/doc-converter/',
-			description: 'The base URL of your presalytics-converter API server',
+			description: 'The base URL of your Presalytics Converter API server',
 		},
 		{
 			displayName: 'API Key',

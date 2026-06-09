@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-presalytics-converter",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "This api converts file formats of OpenXml and OpenOffice documents formats to vector files (e.g., svg)",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-presalytics-converter",
@@ -11,7 +11,7 @@
     "n8n-community-node-package",
     "openapi",
     "swagger",
-    "api",
+    "API",
     "automation",
     "workflow",
     "presalytics-converter"

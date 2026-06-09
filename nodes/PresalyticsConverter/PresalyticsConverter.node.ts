@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class PresalyticsConverter implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'presalytics-converter',
+		displayName: 'Presalytics Converter',
 		name: 'N8nDevPresalyticsConverter',
 		icon: { light: 'file:./presalytics-converter.svg', dark: 'file:./presalytics-converter.dark.svg' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'This api converts file formats of OpenXml and OpenOffice documents formats to vector files (e.g., svg)',
-		defaults: { name: 'presalytics-converter' },
+		defaults: { name: 'Presalytics Converter' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
